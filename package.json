@@ -1,0 +1,11 @@
+{
+  "name": "pi-alerts",
+  "version": "0.1.0",
+  "description": "Customizable chimes and notifications for pi",
+  "keywords": ["pi-package"],
+  "main": "extensions/pi-alerts.ts",
+  "pi": {
+    "extensions": ["./extensions"],
+    "skills": ["./skills"]
+  }
+}
