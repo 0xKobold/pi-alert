@@ -1,5 +1,5 @@
 {
-  "name": "pi-alerts",
+  "name": "0xkobold/pi-alerts",
   "version": "0.1.0",
   "description": "Customizable chimes and notifications for pi",
   "keywords": ["pi-package"],
